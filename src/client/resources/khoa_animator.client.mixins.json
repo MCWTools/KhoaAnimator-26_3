@@ -1,0 +1,7 @@
+{
+	"required": true,
+	"package": "khoa.animator.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": ["CameraMixin", "HumanoidRenderStateMixin", "AvatarRendererMixin", "HumanoidModelMixin", "ClockInstanceAccessor", "GameRendererFovMixin", "GuiMixin", "GuiMixin$Hand", "LevelLookMixin", "EntityHideMixin", "SkyLookMixin$Sky", "SkyLookMixin$Fog"],
+	"injectors": { "defaultRequire": 1 }
+}

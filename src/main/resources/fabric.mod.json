@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "khoa_animator",
+	"version": "${version}",
+	"name": "Khoa Animator",
+	"description": "In-game animation editor: NPCs, camera, world, particles and video export.",
+	"authors": ["Khoa"],
+	"license": "All-Rights-Reserved",
+	"icon": "assets/khoa_animator/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["khoa.animator.Animator"],
+		"client": ["khoa.animator.client.AnimatorClient"]
+	},
+	"mixins": [{"config": "khoa_animator.client.mixins.json", "environment": "client"}],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
